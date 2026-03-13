@@ -1,0 +1,23 @@
+1° erro não tem o express/a pasta node_modules instalado
+
+2° erro no server.js não tem "const express = require("express");"
+
+3° na linha 3 do app.js o caminho está errado, o correto é "const usuariosRoutes = require("./routes/usuarios");" estava faltando um s
+
+4° erro na linha 4 do usuarios.js o caminho está errado, o correto é "const usuariosController = require("../controllers/usuariosController");" estava faltando um s
+
+5° erro na linha 6 do usuarios.js esta escrito router.post, o correto seria router.get
+
+6° no arquivo usuariosController.js não tem o "module.exports = {listarUsuarios};" impossibilitando de rodar
+
+7° erro no arquivo hello.js o router.get está tentando buscar a função ola, sendo que a correta seria hello
+
+8° erro no arquivo helloController,a função module.exports estava escrita errada, faltando um S
+
+9° erro no arquivo server.js o console log "console.log("Servidor rodando na porta ${PORT}")" ta escrito com aspas duplas, o certo seria  com crase console.log(`Servidor rodando na porta ${PORT}`)
+
+10° erro no arquivo usuariosController.js está escrito req.json o correto é res.json
+
+11° erro no arquivo app.js na linha 9, o codigo está comentado, nao permitindo que ele execute
+
+12° erro no arquivo helloController.js na linha 3 está escrito mensage, e não mensagem.
